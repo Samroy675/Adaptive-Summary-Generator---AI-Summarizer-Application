@@ -1,4 +1,4 @@
-﻿using AdaptiveSummaryGenerator.Core.Interfaces;
+﻿using AdaptiveSummaryGenerator.Core.Prompts;
 using Microsoft.Extensions.Logging;
 using Microsoft.SemanticKernel;
 using Microsoft.SemanticKernel.Connectors.OpenAI;
@@ -8,79 +8,34 @@ namespace AdaptiveSummaryGenerator.Core.Plugins;
 
 public class SummaryPlugin
 {
-    private readonly IPromptLoaderService _promptLoader;
     private readonly Kernel _kernel;
     private readonly ILogger<SummaryPlugin> _logger;
 
-    public SummaryPlugin(IPromptLoaderService promptLoader, Kernel kernel, ILogger<SummaryPlugin> logger)
+    public SummaryPlugin(Kernel kernel, ILogger<SummaryPlugin> logger)
     {
-        _promptLoader = promptLoader;
         _kernel = kernel;
         _logger = logger;
     }
 
-    [KernelFunction("GenerateGeneralSummary")]
-    [Description("Generates a general overall summary.")]
-    public async Task<string> GenerateGeneralSummaryAsync(string inputText, string summaryLength, string outputFormat)
+    [KernelFunction("GenerateAdaptiveSummary")]
+    [Description("Generates a summary dynamically based on summary focus, length and output format.")]
+    public async Task<string> GenerateAdaptiveSummaryAsync(
+        string inputText,
+        string summaryFocus,
+        string summaryLength,
+        string outputFormat)
     {
-        var template = await _promptLoader.LoadAsync("general-summary");
+        _logger.LogInformation("Executing adaptive summarization plugin for Focus: {Focus}", summaryFocus);
 
         var args = new KernelArguments
         {
             ["inputText"] = inputText,
+            ["summaryFocus"] = summaryFocus,
             ["summaryLength"] = summaryLength,
             ["outputFormat"] = outputFormat
         };
 
-        return await ExecutePromptAsync(template, args, "General");
-    }
-
-    [KernelFunction("GenerateTechnicalSummary")]
-    [Description("Generates a technical focused summary.")]
-    public async Task<string> GenerateTechnicalSummaryAsync(string inputText, string summaryLength, string outputFormat)
-    {
-        var template = await _promptLoader.LoadAsync("technical-summary");
-
-        var args = new KernelArguments
-        {
-            ["inputText"] = inputText,
-            ["summaryLength"] = summaryLength,
-            ["outputFormat"] = outputFormat
-        };
-
-        return await ExecutePromptAsync(template, args, "Technical");
-    }
-
-    [KernelFunction("GenerateBusinessSummary")]
-    [Description("Generates a business focused summary.")]
-    public async Task<string> GenerateBusinessSummaryAsync(string inputText, string summaryLength, string outputFormat)
-    {
-        var template = await _promptLoader.LoadAsync("business-summary");
-
-        var args = new KernelArguments
-        {
-            ["inputText"] = inputText,
-            ["summaryLength"] = summaryLength,
-            ["outputFormat"] = outputFormat
-        };
-
-        return await ExecutePromptAsync(template, args, "Business");
-    }
-
-    [KernelFunction("GenerateKeyPointSummary")]
-    [Description("Generates only key point highlights.")]
-    public async Task<string> GenerateKeyPointSummaryAsync(string inputText, string summaryLength, string outputFormat)
-    {
-        var template = await _promptLoader.LoadAsync("keypoint-summary");
-
-        var args = new KernelArguments
-        {
-            ["inputText"] = inputText,
-            ["summaryLength"] = summaryLength,
-            ["outputFormat"] = outputFormat
-        };
-
-        return await ExecutePromptAsync(template, args, "KeyPoints");
+        return await ExecutePromptAsync(PromptTemplates.AdaptiveSummaryPrompt, args);
     }
 
     [KernelFunction("AnalyzeContentNature")]
@@ -89,8 +44,6 @@ public class SummaryPlugin
     {
         _logger.LogInformation("Content analyzer invoked for automatic focus detection.");
         _logger.LogInformation("Analyzing semantic nature of incoming text...");
-
-        var template = await _promptLoader.LoadAsync("content-analyzer");
 
         var args = new KernelArguments
         {
@@ -109,7 +62,7 @@ public class SummaryPlugin
             ["default"] = settings
         };
 
-        var result = await _kernel.InvokePromptAsync(template, args);
+        var result = await _kernel.InvokePromptAsync(PromptTemplates.ContentAnalyzerPrompt, args);
 
         _logger.LogInformation("Raw analyzer model response: {AnalyzerResponse}", result.GetValue<string>());
 
@@ -120,10 +73,8 @@ public class SummaryPlugin
         return detectedFocus;
     }
 
-    private async Task<string> ExecutePromptAsync(string template, KernelArguments args, string summaryType)
+    private async Task<string> ExecutePromptAsync(string template, KernelArguments args)
     {
-        _logger.LogInformation("Executing {SummaryType} summarization plugin.", summaryType);
-
         var settings = new OpenAIPromptExecutionSettings
         {
             Temperature = 0.1,
@@ -138,7 +89,6 @@ public class SummaryPlugin
         var result = await _kernel.InvokePromptAsync(template, args);
 
         _logger.LogInformation("Raw response from kernel: {Response}", result.GetValue<string>());
-
         _logger.LogInformation("Summary generated successfully.");
 
         return result.GetValue<string>() ?? string.Empty;

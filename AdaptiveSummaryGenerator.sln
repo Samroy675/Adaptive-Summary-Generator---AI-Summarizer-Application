@@ -5,7 +5,9 @@ VisualStudioVersion = 17.14.37203.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdaptiveSummaryGenerator.Core", "AdaptiveSummaryGenerator.Core\AdaptiveSummaryGenerator.Core.csproj", "{4A5AD60A-718E-44C3-9195-8DCAB5490F16}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdaptiveSummaryGenerator.Api", "AdaptiveSummaryGenerator.Api\AdaptiveSummaryGenerator.Api.csproj", "{73310D5E-1567-03A6-AAC0-F968B03F6F9E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdaptiveSummaryGenerator.UI", "AdaptiveSummaryGenerator.UI\AdaptiveSummaryGenerator.UI.csproj", "{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdaptiveSummaryGenerator.API", "AdaptiveSummaryGenerator.API\AdaptiveSummaryGenerator.API.csproj", "{73310D5E-1567-03A6-AAC0-F968B03F6F9E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,6 +19,10 @@ Global
 		{4A5AD60A-718E-44C3-9195-8DCAB5490F16}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4A5AD60A-718E-44C3-9195-8DCAB5490F16}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4A5AD60A-718E-44C3-9195-8DCAB5490F16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}.Release|Any CPU.Build.0 = Release|Any CPU
 		{73310D5E-1567-03A6-AAC0-F968B03F6F9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{73310D5E-1567-03A6-AAC0-F968B03F6F9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{73310D5E-1567-03A6-AAC0-F968B03F6F9E}.Release|Any CPU.ActiveCfg = Release|Any CPU

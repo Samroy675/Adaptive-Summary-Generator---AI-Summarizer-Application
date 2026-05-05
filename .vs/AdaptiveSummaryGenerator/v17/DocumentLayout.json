@@ -1,82 +1,158 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\",
+  "WorkspaceRootPath": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\services\\kernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\services\\kernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\plugins\\summaryplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\plugins\\summaryplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\plugins\\summaryplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\dependencyinjection\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\dependencyinjection\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\prompts\\prompttemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\prompts\\prompttemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\extensions\\endpointregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|solutionrelative:adaptivesummarygenerator.api\\extensions\\endpointregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\endpoints\\summaryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|solutionrelative:adaptivesummarygenerator.api\\endpoints\\summaryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|solutionrelative:adaptivesummarygenerator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\services\\requestvalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\services\\requestvalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\services\\promptloaderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\services\\promptloaderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\prompts\\technical-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\prompts\\technical-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\prompts\\keypoint-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\prompts\\keypoint-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\prompts\\general-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\prompts\\general-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\prompts\\business-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\prompts\\business-summary.prompt.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\models\\responses\\summarygenerationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\models\\responses\\summarygenerationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\models\\requests\\summarygenerationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\models\\requests\\summarygenerationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\interfaces\\ikernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\interfaces\\ikernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\interfaces\\ikernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\enums\\summarylengthtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\models\\requests\\summarygenerationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\models\\requests\\summarygenerationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\services\\kernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\services\\kernelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\pages\\summarymetadata.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\pages\\summarymetadata.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\pages\\thoughtprocesspanel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\pages\\thoughtprocesspanel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\pages\\about.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\pages\\about.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\dependencyinjection\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\dependencyinjection\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\endpoints\\summaryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|solutionrelative:adaptivesummarygenerator.api\\endpoints\\summaryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|solutionrelative:adaptivesummarygenerator.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\services\\requestvalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\services\\requestvalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\extensions\\endpointregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|solutionrelative:adaptivesummarygenerator.api\\extensions\\endpointregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.API\\AdaptiveSummaryGenerator.API.csproj|solutionrelative:adaptivesummarygenerator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\services\\dummysummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\services\\dummysummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\services\\realsummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\services\\realsummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\services\\isummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\services\\isummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\models\\summarymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\models\\summarymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\layout\\appfooter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\layout\\appfooter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\layout\\navbar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\layout\\navbar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\enums\\summarylengthtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\enums\\summarylengthtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\enums\\summaryfocustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\enums\\summaryfocustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\enums\\summaryfocustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\enums\\outputformattype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\enums\\outputformattype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\enums\\outputformattype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|c:\\users\\6152789\\documents\\genai assignment 2 - asg\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{73310D5E-1567-03A6-AAC0-F968B03F6F9E}|AdaptiveSummaryGenerator.Api\\AdaptiveSummaryGenerator.Api.csproj|solutionrelative:adaptivesummarygenerator.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\pages\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\pages\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\wwwroot\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\wwwroot\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.ui\\wwwroot\\css\\asg.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{71B53B3A-A2E3-FB12-5468-F6F4DDE90B50}|AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI.csproj|solutionrelative:adaptivesummarygenerator.ui\\wwwroot\\css\\asg.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\models\\responses\\summarygenerationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\models\\responses\\summarygenerationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|c:\\users\\6152789\\desktop\\asg - assignment\\adaptivesummarygenerator.sln\\adaptivesummarygenerator.core\\interfaces\\irequestvalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5AD60A-718E-44C3-9195-8DCAB5490F16}|AdaptiveSummaryGenerator.Core\\AdaptiveSummaryGenerator.Core.csproj|solutionrelative:adaptivesummarygenerator.core\\interfaces\\irequestvalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Components\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,7 +162,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 35,
           "Children": [
             {
               "$type": "Bookmark",
@@ -94,254 +170,486 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RequestValidationService.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:14:23.592Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "PromptLoaderService.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\PromptLoaderService.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Services\\PromptLoaderService.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\PromptLoaderService.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Services\\PromptLoaderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:14:22.495Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "technical-summary.prompt.txt",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\technical-summary.prompt.txt",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Prompts\\technical-summary.prompt.txt",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\technical-summary.prompt.txt",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Prompts\\technical-summary.prompt.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-04-29T05:14:20.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "keypoint-summary.prompt.txt",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\keypoint-summary.prompt.txt",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Prompts\\keypoint-summary.prompt.txt",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\keypoint-summary.prompt.txt",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Prompts\\keypoint-summary.prompt.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-04-29T05:14:19.316Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "general-summary.prompt.txt",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\general-summary.prompt.txt",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Prompts\\general-summary.prompt.txt",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\general-summary.prompt.txt",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Prompts\\general-summary.prompt.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-04-29T05:14:17.82Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "business-summary.prompt.txt",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\business-summary.prompt.txt",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Prompts\\business-summary.prompt.txt",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\business-summary.prompt.txt",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Prompts\\business-summary.prompt.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-04-29T05:14:16.631Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SummaryPlugin.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Title": "PromptTemplates.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\PromptTemplates.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Prompts\\PromptTemplates.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Prompts\\PromptTemplates.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Prompts\\PromptTemplates.cs",
+              "ViewState": "AgIAACMAAAAwAwAAAIApwCgAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:14:15.23Z",
+              "WhenOpened": "2026-05-05T05:03:53.903Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "SummaryGenerationResponse.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:14:09.52Z",
-              "EditorCaption": ""
+              "DocumentIndex": 31,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAACJegIAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-04T08:23:32.225Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "SummaryGenerationRequest.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:14:07.577Z",
-              "EditorCaption": ""
+              "DocumentIndex": 32,
+              "Title": "asg.css",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\wwwroot\\css\\asg.css",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\wwwroot\\css\\asg.css",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\wwwroot\\css\\asg.css",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\wwwroot\\css\\asg.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8BAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-04T08:18:31.78Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "IKernelService.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
+              "DocumentIndex": 30,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\appsettings.json",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\appsettings.json",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\appsettings.json",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:14:02.766Z",
-              "EditorCaption": ""
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T08:11:51.732Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "SummaryLengthType.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Program.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Program.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAzczMzMwHwAoAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:13:57.94Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "SummaryFocusType.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T05:13:52.124Z",
+              "WhenOpened": "2026-05-04T08:07:27.106Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Api\\appsettings.json",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\appsettings.json",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Api\\appsettings.json",
+              "Title": "ISummaryService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Services\\ISummaryService.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Services\\ISummaryService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Services\\ISummaryService.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Services\\ISummaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:07:19.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DummySummaryService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "ViewState": "AgIAADUAAAAAxMzMzMwGwA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:07:17.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Routes.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:07:13.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "ViewState": "AgIAAAgAAACAZmZmZmYUwBIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:07:12.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\_Imports.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\_Imports.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-04-29T05:11:01.933Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:07:10.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThoughtProcessPanel.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\ThoughtProcessPanel.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\ThoughtProcessPanel.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\ThoughtProcessPanel.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\ThoughtProcessPanel.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:07:09.038Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
+              "Title": "SummaryMetadata.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\SummaryMetadata.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\SummaryMetadata.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\SummaryMetadata.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\SummaryMetadata.razor",
+              "ViewState": "AgIAABoAAACAmZmZmdkhwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:07:07.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAMcAAABAMzMzMzMmwM4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:07:04.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\AppState.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\AppState.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\AppState.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\AppState.cs",
+              "ViewState": "AgIAAAQAAADwMjMzM/MqwAIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:07:00.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NavBar.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Layout\\NavBar.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Layout\\NavBar.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Layout\\NavBar.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Layout\\NavBar.razor",
+              "ViewState": "AgIAAAEAAADw/////78twAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:06:56.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppFooter.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Layout\\AppFooter.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Layout\\AppFooter.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Layout\\AppFooter.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Layout\\AppFooter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:06:50.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IRequestValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Interfaces\\IRequestValidationService.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Interfaces\\IRequestValidationService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Interfaces\\IRequestValidationService.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Interfaces\\IRequestValidationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:06:22.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\Program.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.API\\Program.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\Program.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:06:08.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SummaryEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\Endpoints\\SummaryEndpoints.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.API\\Endpoints\\SummaryEndpoints.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\Endpoints\\SummaryEndpoints.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.API\\Endpoints\\SummaryEndpoints.cs",
+              "ViewState": "AgIAAAYAAADgmZmZmVkuwA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:06:03.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EndpointRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\Extensions\\EndpointRegistration.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.API\\Extensions\\EndpointRegistration.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\Extensions\\EndpointRegistration.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.API\\Extensions\\EndpointRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:31:09.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.API\\appsettings.json",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T07:30:51.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "About.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\About.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\About.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Pages\\About.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Pages\\About.razor",
+              "ViewState": "AgIAACwAAAAAzMzMzMwHwAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T07:28:06.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SummaryModels.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Models\\SummaryModels.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Models\\SummaryModels.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Models\\SummaryModels.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Models\\SummaryModels.cs",
+              "ViewState": "AgIAAAIAAADgzMzMzOw5wAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:27:51.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RealSummaryService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:24:06.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.UI\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.UI\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.UI\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T07:23:52.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Components\\App.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T08:27:29.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:14:24.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RealSummaryService.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "ToolTip": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\RealSummaryService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA1wBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:14:10.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DummySummaryService.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "ToolTip": "C:\\Users\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\samro\\OneDrive\\Documents\\Adaptive Summary Generator\\Frontend Service\\AdaptiveSummaryGenerator.UI\\AdaptiveSummaryGenerator.UI\\Services\\DummySummaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:14:09.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SummaryFocusType.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryFocusType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:13:52.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SummaryLengthType.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Enums\\SummaryLengthType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:13:57.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OutputFormatType.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T04:13:47.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "KernelService.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\KernelService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\KernelService.cs",
               "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Services\\KernelService.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\KernelService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\KernelService.cs",
               "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Services\\KernelService.cs",
-              "ViewState": "AgIAAEwAAABgnJmZmdklwFIAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-29T04:17:57.507Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ServiceRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
-              "ViewState": "AgIAAAgAAADgZmZmZuYcwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "RequestValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Services\\RequestValidationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T04:17:38.473Z",
+              "WhenOpened": "2026-04-29T05:14:23.592Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SummaryPlugin.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Plugins\\SummaryPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:14:15.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SummaryGenerationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Models\\Responses\\SummaryGenerationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:14:09.52Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "EndpointRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\Extensions\\EndpointRegistration.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Api\\Extensions\\EndpointRegistration.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\Extensions\\EndpointRegistration.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Api\\Extensions\\EndpointRegistration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "SummaryGenerationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Models\\Requests\\SummaryGenerationRequest.cs",
+              "ViewState": "AgIAAAEAAABAMzMzMzMrwAYAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T04:17:14.244Z",
+              "WhenOpened": "2026-04-29T05:14:07.577Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\Program.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Api\\Program.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\Program.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Api\\Program.cs",
-              "ViewState": "AgIAADIAAACANDMzM/MmwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "IKernelService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Interfaces\\IKernelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T04:17:12.822Z",
+              "WhenOpened": "2026-04-29T05:14:02.766Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SummaryEndpoints.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\Endpoints\\SummaryEndpoints.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Api\\Endpoints\\SummaryEndpoints.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Api\\Endpoints\\SummaryEndpoints.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Api\\Endpoints\\SummaryEndpoints.cs",
-              "ViewState": "AgIAAAoAAAAAaWZmZmYcwBcAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\6152789\\Desktop\\ASG - Assignment\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
+              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\DependencyInjection\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T04:17:10.33Z",
+              "WhenOpened": "2026-04-29T04:17:38.473Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "OutputFormatType.cs",
-              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
-              "RelativeDocumentMoniker": "AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
-              "ToolTip": "C:\\Users\\6152789\\Documents\\GenAI Assignment 2 - ASG\\AdaptiveSummaryGenerator.Sln\\AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
-              "RelativeToolTip": "AdaptiveSummaryGenerator.Core\\Enums\\OutputFormatType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T04:13:47.864Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             }
           ]
         }

@@ -19,7 +19,7 @@ namespace AdaptiveSummaryGenerator.Core.Services
         private bool _pluginsAdded = false;
 
         public KernelService(
-            Kernel kernel, 
+            Kernel kernel,
             IServiceProvider serviceProvider,
             ILogger<KernelService> logger,
             IRequestValidationService requestValidationService)
@@ -30,17 +30,17 @@ namespace AdaptiveSummaryGenerator.Core.Services
             _requestValidationService = requestValidationService;
 
             EnsurePluginsAdded();
-
         }
 
         private void EnsurePluginsAdded()
         {
             if (_pluginsAdded) return;
+
             var plugin = _serviceProvider.GetRequiredService<SummaryPlugin>();
             _kernel.Plugins.AddFromObject(plugin);
+
             _pluginsAdded = true;
         }
-
 
         public async Task<SummaryGenerationResponse> GenerateAdaptiveSummaryAsync(SummaryGenerationRequest request)
         {
@@ -52,19 +52,22 @@ namespace AdaptiveSummaryGenerator.Core.Services
 
             try
             {
+                _requestValidationService.Validate(request);
+
+                EnsurePluginsAdded();
+
                 var summaryPlugin = _serviceProvider.GetRequiredService<SummaryPlugin>();
 
                 string resolvedFocus = request.SummaryFocus.ToString();
-                if(request.SummaryFocus == Enums.SummaryFocusType.Auto)
+
+                if (request.SummaryFocus == Enums.SummaryFocusType.Auto)
                 {
                     resolvedFocus = await summaryPlugin.AnalyzeContentNatureAsync(request.InputText);
 
                     _logger.LogInformation("Auto mode selected. AI classified content as: {ResolvedFocus}", resolvedFocus);
                 }
 
-                _requestValidationService.Validate(request);
-                EnsurePluginsAdded();
-                var prompt = BuildSummaryPrompt(request, resolvedFocus);
+                var orchestrationPrompt = BuildSummaryPrompt(request, resolvedFocus);
 
                 _logger.LogInformation("Resolved Summary Focus Used For Prompt Routing: {ResolvedFocus}", resolvedFocus);
                 _logger.LogInformation("Prompt sent to Semantic Kernel orchestrator.");
@@ -84,7 +87,7 @@ namespace AdaptiveSummaryGenerator.Core.Services
                     }
                 };
 
-                var result = await _kernel.InvokePromptAsync(prompt, arguments);
+                var result = await _kernel.InvokePromptAsync(orchestrationPrompt, arguments);
 
                 var responseText = result.GetValue<string>() ?? string.Empty;
 
@@ -106,7 +109,7 @@ namespace AdaptiveSummaryGenerator.Core.Services
                 {
                     GeneratedSummary = string.Empty,
                     IsSuccess = false,
-                    Message = $"Error generating summary: {ex.ToString()}"
+                    Message = $"Error generating summary: {ex.Message}"
                 };
             }
         }
@@ -116,23 +119,19 @@ namespace AdaptiveSummaryGenerator.Core.Services
             return $@"
             You are an orchestration agent.
 
-            Available functions:
-            - GenerateGeneralSummary(inputText, summaryLength, outputFormat)
-            - GenerateTechnicalSummary(inputText, summaryLength, outputFormat)
-            - GenerateBusinessSummary(inputText, summaryLength, outputFormat)
-            - GenerateKeyPointSummary(inputText, summaryLength, outputFormat)
+            Available function:
+            - GenerateAdaptiveSummary(inputText, summaryFocus, summaryLength, outputFormat)
 
             Rules:
-            - Select exactly one function based on SummaryFocus.
-            - Never generate summary yourself.
-            - Always invoke one function.
+             - Never generate summary on your own.          
+             - Always invoke GenerateAdaptiveSummary.
+             - Pass all user parameters correctly.
 
-           Function Inputs:
-           inputText = {request.InputText}
-           summaryLength = {request.SummaryLength}
-           outputFormat = {request.OutputFormat}
-
-           Requested SummaryFocus: {resolvedFocus}";
+            Function Inputs:
+             inputText = {request.InputText}
+             summaryFocus = {resolvedFocus}
+             summaryLength = {request.SummaryLength}
+             outputFormat = {request.OutputFormat}";
         }
     }
 }
